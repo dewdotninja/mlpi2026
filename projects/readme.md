@@ -8,7 +8,7 @@ Example of interesting student projects
 * [Residual Reinforcement Learning on Top of a Nominal-Tuned PID Controller: Learning to Compensate Unmodelled Payload, Friction and Actuator Delay in a Robot Joint](MLPI_Project_Bhubes.pdf)
 * [Learning to Inspect Without Defects : Engineering-Inspired Synthetic Defect Generation for Visual Anomaly Detection](MLPI_TCS.pdf)
 * [The Self-Learning PitCrew : Fleet Maintenance Scheduling with LSTM-Based RUL Prediction and Deep Q-Learning](PitCrew_Report_Cheepchanok.pdf)
-* [ArmDoc: A Digital Twin Framework for Fault Detection, Diagnosis and Compensation](Arm3Doc_report_Akhamsiri.pdf)
+* [ArmDoc: A Digital Twin Framework for Fault Detection, Diagnosis and Compensation](Arm3Doc_Report_Akhamsiri.pdf)
 * [Process-to-Product Correlation : Predictive Defect Warning and CLosed-Loop Control for Heat Sealing of Packaging Film](MLPI_Project_STS.pdf)
 * [Early Warning of Bearing Failure from Vibration Data : A Healthy-Data-Only Anomaly Detection Study on the NASA IMS Run-to-Failure Dataset](Report_KCP.pdf)
 * [Reinforcement learning: how to learn to play Pac-Man?](Rapport_final_Quentin.pdf)
