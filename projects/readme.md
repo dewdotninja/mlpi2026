@@ -12,5 +12,5 @@ Example of interesting student projects
 * [Process-to-Product Correlation : Predictive Defect Warning and CLosed-Loop Control for Heat Sealing of Packaging Film](MLPI_Project_STS.pdf)
 * [Early Warning of Bearing Failure from Vibration Data : A Healthy-Data-Only Anomaly Detection Study on the NASA IMS Run-to-Failure Dataset](Report_KCP.pdf)
 * [Reinforcement learning: how to learn to play Pac-Man?](Rapport_final_Quentin.pdf)
-* 
+  
 
