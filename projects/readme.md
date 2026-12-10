@@ -3,7 +3,7 @@
 Example of interesting student projects
 
 * [Learning What the Model Misses : Residual Dynamics for Torque Control of a 7-DoF Robot Arm](MLPI_Report_PSS.pdf)
-* [Do Time_Series Foundation Models Know When and Engine Will Fail? Zero-shot, few-shot and hybrid remaining-useful-life prediction with Chronos-2 on the NASA C_MAPSS turbofan data](MLPI_Project_Pradermchai.pdf)
+* [Do Time Series Foundation Models Know When and Engine Will Fail? Zero-shot, few-shot and hybrid remaining-useful-life prediction with Chronos-2 on the NASA C_MAPSS turbofan data](MLPI_Project_Pradermchai.pdf)
 * [Machine Learning-Based Detection and Localization of Vehicle Wheel Imbalance Using Physics-Based Simulation](Wheel_Imbalance_Report_SEK.pdf)
 * [Residual Reinforcement Learning on Top of a Nominal-Tuned PID Controller: Learning to Compensate Unmodelled Payload, Friction and Actuator Delay in a Robot Joint](MLPI_Project_Bhubes.pdf)
 * [Learning to Inspect Without Defects : Engineering-Inspired Synthetic Defect Generation for Visual Anomaly Detection](MLPI_TCS.pdf)
