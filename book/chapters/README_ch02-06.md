@@ -9,9 +9,8 @@ Ch 4 regression, Ch 5 ensembles, Ch 6 unsupervised learning).
 
 Each chapter folder holds:
 
-* `chXX_*.md` — the chapter text (equations in LaTeX, figures referenced from `figures/`);
-* `chXX_*.ipynb` — the companion notebook, executed, with all outputs embedded;
-* `figures/` — every figure used by the text, written by the notebook (`savefig(...)`).
+* `chXX_*.ipynb` — the chapter: full text (equations in LaTeX) interleaved with the code, executed, with all outputs embedded;
+* `figures/` — every figure of the chapter, written by the notebook (`savefig(...)`).
 
 All data sets are **synthetic but physically built** and generated inside each notebook with a
 fixed seed, so every notebook runs offline and every number in the text is reproducible. No book
@@ -19,11 +18,11 @@ figures or third-party data sets (Iris, Wine, Ames Housing, Kaggle) are used.
 
 | week | chapter | running example | replaces |
 |---|---|---|---|
-| 2 | [Ch 2 — Data from machines](ch02_data_from_machines/ch02_data_from_machines.md) | vibration waveforms → condition indicators for 24 machines in four conditions; missing tachometer data, cable spikes, one-hot encoding, pipelines, and splitting by machine | Lect 2 preprocessing slides and Lab 2 (no notebook existed) |
-| 2 | [Ch 3 — A tour of classifiers](ch03_classifiers/ch03_classifiers.md) | sorting washers, nuts and bushings on a conveyor from vision + load-cell measurements; reachable workspace of a 2-link arm (kernel SVM) | Lect 2 supplements 1–3 (Iris, Raschka ch. 3 figures) |
-| 3 | [Ch 4 — Regression](ch04_regression/ch04_regression.md) | predicting CNC spindle power from cutting parameters (MRR physics, chatter outliers); Stribeck friction of a robot joint (LWR) | Lect 3 supplement 1 (Ames Housing, Kaggle salary data) |
-| 4 | [Ch 5 — Ensemble learning](ch05_ensembles/ch05_ensembles.md) | diagnosing bearing vs gear-tooth wear in a robot wrist gearbox from 13 vibration/current indicators | Lect 4 supplement 1 (Wine, Iris, Raschka ch. 7 figures) |
-| 5 | [Ch 6 — Unsupervised learning: PCA, LDA and clustering](ch06_unsupervised/ch06_unsupervised.md) | PCA/LDA on the gearbox indicators; k-means on a palletising cell's cycle log | Lect 5 supplements 1–2 (Wine, `make_blobs`) |
+| 2 | [Ch 2 — Data from machines](ch02_data_from_machines/ch02_data_from_machines.ipynb) | vibration waveforms → condition indicators for 24 machines in four conditions; missing tachometer data, cable spikes, one-hot encoding, pipelines, and splitting by machine | Lect 2 preprocessing slides and Lab 2 (no notebook existed) |
+| 2 | [Ch 3 — A tour of classifiers](ch03_classifiers/ch03_classifiers.ipynb) | sorting washers, nuts and bushings on a conveyor from vision + load-cell measurements; reachable workspace of a 2-link arm (kernel SVM) | Lect 2 supplements 1–3 (Iris, Raschka ch. 3 figures) |
+| 3 | [Ch 4 — Regression](ch04_regression/ch04_regression.ipynb) | predicting CNC spindle power from cutting parameters (MRR physics, chatter outliers); Stribeck friction of a robot joint (LWR) | Lect 3 supplement 1 (Ames Housing, Kaggle salary data) |
+| 4 | [Ch 5 — Ensemble learning](ch05_ensembles/ch05_ensembles.ipynb) | diagnosing bearing vs gear-tooth wear in a robot wrist gearbox from 13 vibration/current indicators | Lect 4 supplement 1 (Wine, Iris, Raschka ch. 7 figures) |
+| 5 | [Ch 6 — Unsupervised learning: PCA, LDA and clustering](ch06_unsupervised/ch06_unsupervised.ipynb) | PCA/LDA on the gearbox indicators; k-means on a palletising cell's cycle log | Lect 5 supplements 1–2 (Wine, `make_blobs`) |
 
 The gearbox data set is shared by Chapters 5 and 6 (same generator, same seed).
 
