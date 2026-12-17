@@ -10,7 +10,7 @@ Chapter drafts expanded from the 2026 lecture supplements, labs and extras, numb
 | [4. Regression](chapters/ch04_regression/ch04_regression.ipynb) | Lecture 3 supplement, rewritten with robotics data; new notebook |
 | [5. Ensemble learning](chapters/ch05_ensembles/ch05_ensembles.ipynb) | Lecture 4 supplement, rewritten with robotics data; new notebook |
 | [6. Compressing and grouping machine data](chapters/ch06_unsupervised/ch06_unsupervised.ipynb) | Lecture 5 supplements 1–2, rewritten; DBSCAN notebooks |
-| [7. Honest evaluation and tuning](chapters/ch07_honest_evaluation_and_tuning.md) | Lecture 6 and its supplement |
+| [7. Honest evaluation and tuning](chapters/ch07_honest_eval/ch07_honest_evaluation_and_tuning.ipynb) | Lecture 6 and its supplement |
 | [8. Neural networks and PyTorch](chapters/ch08_neural_networks_and_pytorch.md) | Lecture 7 and its supplement |
 | [9. Training craft](chapters/ch09_training_craft.md) | Lecture 8, its supplement, Lab 8 |
 | [10. CNNs for visual inspection](chapters/ch10_cnns_for_visual_inspection.md) | Lecture 9 and its supplement |
